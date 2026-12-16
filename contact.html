@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Triple A Café for branch questions, workshop inquiries, and sample reservations.">
+  <title>Triple A Café | Contact and Visit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="site-logo" href="index.html">Triple A Café</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="branches.html">Branches</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <p class="eyebrow">We would love to hear from you</p>
+    <h1>Contact and Visit</h1>
+    <p class="section-intro">
+      Have a question about our menu, branches, or creative workshops?
+      Send us an inquiry or check the sample branch details below.
+    </p>
+
+    <section class="section contact-grid">
+      <div class="contact-card">
+        <h2>Send an inquiry</h2>
+        <form onsubmit="event.preventDefault(); alert('Thank you! This is a sample form for the educational project. Please connect it to a form service to receive messages.');">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          </div>
+          <div>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="branch">Branch</label>
+            <select id="branch" name="branch">
+              <option>Panabo</option>
+              <option>Cebu</option>
+              <option>Baguio</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+          <button class="button" type="submit">Send inquiry</button>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <h2>Branch information</h2>
+        <h3>Panabo</h3>
+        <address>Panabo, Davao del Norte</address>
+        <p>Featured fruit: Banana</p>
+
+        <h3>Cebu</h3>
+        <address>Cebu City</address>
+        <p>Featured fruit: Mango</p>
+
+        <h3>Baguio</h3>
+        <address>Baguio City</address>
+        <p>Featured fruit: Strawberry</p>
+      </div>
+    </section>
+
+    <!-- NEW: MAP SECTION -->
+    <section class="section">
+      <h2>Find a branch</h2>
+      <p class="section-intro">Sample map for the Panabo branch. Replace with the actual branch location if available.</p>
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps?q=Panabo%20City%2C%20Davao%20del%20Norte&output=embed"
+          title="Map of Panabo City, Davao del Norte"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Before you visit</h2>
+      <ul class="feature-list">
+        <li>Walk-ins are welcome; reservations are recommended for groups of six or more.</li>
+        <li>Workshop participants should inquire ahead and wait for confirmation.</li>
+        <li>Ask branch staff about ingredient availability and dietary requirements.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>IT111 Final Project — Triple A Café</strong></p>
+    <p>Members: Alyssa Aj A. Ordonio, Angel Mae C. Dumasigan, Martina Alexis N. Tormon</p>
+    <p>&copy; 2026 Triple A Café. Website concept and branch details are presented for educational purposes.</p>
+    <p>AI disclosure: ChatGPT was used for brainstorming, coding assistance, and debugging.</p>
+    <p>Image Sources: Images used on this website were sourced from Pinterest. Credit belongs to the respective photographers and original creators.</p>
+  </footer>
+</body>
+</html>
